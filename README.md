@@ -15,8 +15,8 @@
 
 <a href="https://github.com/mizanur-ai/jobab-ai-assistant"><img src="https://raw.githubusercontent.com/mizanur-ai/jobab-ai-assistant/main/images/banner.jpg" width="100%" alt="Jobab"></a>
 
-Answers customers in Bangla, English and Banglish with the store's real prices and stock, then places the order. **Live in an online grocery store.**<br>
-দোকানের আসল দাম আর স্টক দেখে কাস্টমারকে উত্তর দেয়, রাজি হলে অর্ডারও তৈরি করে।
+Answers customers in Bangla, English and Banglish with the store's real prices and stock, then places the order. **Live in an online grocery store, on the website and Facebook Messenger.**<br>
+দোকানের আসল দাম আর স্টক দেখে কাস্টমারকে উত্তর দেয়, রাজি হলে অর্ডারও তৈরি করে। ওয়েবসাইট আর Facebook Messenger দুই জায়গাতেই চালু।
 
 ### [StoreHub BD](https://github.com/mizanur-ai/storehub-order-manager): order management for online stores
 
